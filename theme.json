@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "bg": "#0c0d0f",
+    "fg": "#f5f7fa",
+    "muted": "#a9b3bd",
+    "card": "#15181c",
+    "accent": "#c8a46a",
+    "btn": "#c8a46a",
+    "btnText": "#0b0b0c",
+    "danger": "#ef4444",
+    "success": "#22c55e"
+  }
+}

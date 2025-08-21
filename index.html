@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hiking Quiz</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Landing page -->
+  <section id="view-home" class="view active home">
+    <header class="topbar">
+      <h1 id="home-title">Hiking Quiz</h1>
+      <button id="btn-open-results" class="ghost">Results</button>
+    </header>
+    <div class="hero" id="home-hero">
+      <div class="hero-inner">
+        <p id="home-subtitle" class="subtitle"></p>
+        <div id="home-logos" class="logos"></div>
+        <div id="home-buttons" class="home-buttons"></div>
+      </div>
+    </div>
+    <div id="home-sections" class="home-sections"></div>
+  </section>
+
+  <!-- Route Map page -->
+  <section id="view-map" class="view">
+    <header class="topbar">
+      <button id="btn-back" class="ghost">← Home</button>
+      <h1 id="route-title">Route</h1>
+      <div class="right">
+        <label class="follow-toggle"><input type="checkbox" id="chk-follow"/> Follow me</label>
+      </div>
+    </header>
+    <div id="map"></div>
+
+    <!-- HUD buttons -->
+    <div class="hud">
+      <button id="btn-center" title="Center on my location">📍</button>
+      <button id="btn-rotate-reset" title="North up">🧭</button>
+      <button id="btn-enable-compass" title="Enable compass">Enable compass</button>
+    </div>
+
+    <!-- Marker info popup (custom dialog) -->
+    <dialog id="dlg-marker">
+      <form method="dialog">
+        <header class="dlg-head">
+          <strong id="mk-name">Point</strong>
+          <button value="cancel" class="x">✕</button>
+        </header>
+        <div id="mk-body" class="dlg-body"></div>
+        <menu>
+          <button id="btn-open-question" disabled>Open question</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <!-- Question modal -->
+    <dialog id="dlg-question">
+      <form method="dialog">
+        <header class="dlg-head">
+          <strong id="q-title">Question</strong>
+          <button value="cancel" class="x">✕</button>
+        </header>
+        <div id="q-options" class="options"></div>
+        <menu>
+          <button value="cancel" class="ghost">Close</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <!-- Finish banner -->
+    <div id="finish-banner" class="finish hidden">
+      <div>
+        <strong>Route complete!</strong>
+        <button id="btn-finish-to-home">See results</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results modal (from Home) -->
+  <dialog id="dlg-results">
+    <form method="dialog">
+      <header class="dlg-head">
+        <strong>My Results</strong>
+        <button value="cancel" class="x">✕</button>
+      </header>
+      <div id="results-container" class="results"></div>
+    </form>
+  </dialog>
+
+  <script>
+    window.MAPTILER_KEY = "QqfAbdJR3y1lNqwkZZ3Z";
+  </script>
+  <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

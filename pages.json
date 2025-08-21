@@ -1,0 +1,32 @@
+{
+  "home": {
+    "title": "Hiking Quiz",
+    "subtitle": "Explore themed routes. Answer on-site questions. Track your progress.",
+    "background": "",
+    "logos": [],
+    "sections": [
+      {
+        "type": "text",
+        "title": "About the project",
+        "body": "These routes combine nature with interactive questions. Visit each point to unlock the question."
+      }
+    ],
+    "buttons": [
+      {
+        "type": "route",
+        "routeId": "route-1",
+        "label": "Hiking route 1"
+      },
+      {
+        "type": "route",
+        "routeId": "route-2",
+        "label": "Hiking route 2"
+      },
+      {
+        "type": "route",
+        "routeId": "route-3",
+        "label": "Hiking route 3"
+      }
+    ]
+  }
+}

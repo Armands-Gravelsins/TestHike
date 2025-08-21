@@ -1,0 +1,187 @@
+{
+  "routes": [
+    {
+      "id": "route-1",
+      "title": "Valmiera Riverside",
+      "center": [
+        25.427,
+        57.5412
+      ],
+      "zoom": 15,
+      "line": {
+        "coordinates": [
+          [
+            25.4258,
+            57.5408
+          ],
+          [
+            25.427,
+            57.5412
+          ],
+          [
+            25.4285,
+            57.542
+          ],
+          [
+            25.43,
+            57.5425
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "id": "r1cp1",
+          "name": "Start",
+          "lng": 25.4258,
+          "lat": 57.5408,
+          "q": "What color is the sky?",
+          "choices": [
+            "Blue",
+            "Red",
+            "Green",
+            "Yellow"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "r1cp2",
+          "name": "Bridge",
+          "lng": 25.4285,
+          "lat": 57.542,
+          "q": "Which animal is wild here?",
+          "choices": [
+            "Cat",
+            "Wolf",
+            "Cow",
+            "Panda"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "r1cp3",
+          "name": "Finish",
+          "lng": 25.43,
+          "lat": 57.5425,
+          "q": "What river flows here?",
+          "choices": [
+            "Gauja",
+            "Daugava",
+            "Lielupe",
+            "Venta"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "route-2",
+      "title": "Old Town Loop",
+      "center": [
+        25.426,
+        57.543
+      ],
+      "zoom": 15,
+      "line": {
+        "coordinates": [
+          [
+            25.426,
+            57.543
+          ],
+          [
+            25.4272,
+            57.5438
+          ],
+          [
+            25.4288,
+            57.5446
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "id": "r2cp1",
+          "name": "Gate",
+          "lng": 25.426,
+          "lat": 57.543,
+          "q": "Season after winter?",
+          "choices": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Fall"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "r2cp2",
+          "name": "Oak",
+          "lng": 25.4288,
+          "lat": 57.5446,
+          "q": "Which is a tree?",
+          "choices": [
+            "Oak",
+            "Stone",
+            "Moss",
+            "Cloud"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "route-3",
+      "title": "Forest Path",
+      "center": [
+        25.425,
+        57.5455
+      ],
+      "zoom": 15,
+      "line": {
+        "coordinates": [
+          [
+            25.425,
+            57.5455
+          ],
+          [
+            25.427,
+            57.546
+          ],
+          [
+            25.428,
+            57.5465
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "id": "r3cp1",
+          "name": "Nest",
+          "lng": 25.425,
+          "lat": 57.5455,
+          "q": "Birds fly with\u2026",
+          "choices": [
+            "Fins",
+            "Wings",
+            "Paws",
+            "Hands"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "r3cp2",
+          "name": "Young tree",
+          "lng": 25.428,
+          "lat": 57.5465,
+          "q": "Young tree is called\u2026",
+          "choices": [
+            "Twig",
+            "Stick",
+            "Sapling",
+            "Brush"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
